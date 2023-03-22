@@ -1,0 +1,3 @@
+The "Robofriends" project consists of a simple web interface that allows users to search for robot friends using a search box. As the user types in their search query, the list of robot friends is filtered to display only the robots whose names match the search query.
+
+The robot friend data is fetched from a mock API using Redux middleware. The project also includes unit tests using Jest and Enzyme to ensure that the application is functioning as expected.
