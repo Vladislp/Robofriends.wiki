@@ -1,0 +1,1 @@
+"Robofriends" is a simple web application that allows users to search through a list of robot friends and find specific robots based on their name. The project is built using React components and Redux for state management.
